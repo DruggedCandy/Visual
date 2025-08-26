@@ -1,0 +1,17 @@
+body {
+    background-color: lightcoral;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+img {
+    display: flex;
+    top: 150px;
+    left: 150px;
+}
